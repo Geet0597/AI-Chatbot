@@ -1,0 +1,5 @@
+/backend/serviceAccountKey.json
+.env
+node_modules
+backend/firebase-debug.log
+backend/firestore-debug.log
